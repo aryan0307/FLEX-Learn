@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlexLearn - Modern Learning Management System</title>
+  <meta name="description" content="A premium learning management system with personalized learning paths, blockchain certifications, and interactive courses.">
+  <meta name="author" content="FlexLearn">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-content">
+      <div class="logo">
+        <div class="logo-icon">FL</div>
+        <span class="logo-text">FlexLearn</span>
+      </div>
+      
+      <nav class="sidebar-nav">
+        <div class="nav-section">
+          <h3>Main Menu</h3>
+          <ul>
+            <li><a href="#"><span class="icon">🏠</span> Home</a></li>
+            <li><a href="#"><span class="icon">📚</span> Courses</a></li>
+            <li><a href="#"><span class="icon">ℹ️</span> About</a></li>
+            <li><a href="#"><span class="icon">📞</span> Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="nav-section">
+          <h3>Account</h3>
+          <ul>
+            <li><a href="#"><span class="icon">🔑</span> Login</a></li>
+            <li><a href="#"><span class="icon">👤</span> Register</a></li>
+            <li><a href="#"><span class="icon">⚙️</span> Settings</a></li>
+          </ul>
+        </div>
+      </nav>
+      
+      <div class="sidebar-footer">
+        <div class="promo-card">
+          <p>Ready to enhance your skills?</p>
+          <button class="btn-primary">Get Started</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="overlay" id="overlay"></div>
+  
+  <button class="sidebar-toggle" id="sidebarToggle">
+    <div id='botton'style="height:18px;
+      width: 18px;
+      margin-bottom: 10px;
+      font-size: 22px;">
+      ☰
+  </div>
+  </button>
+  
+  <header class="header" id="header">
+    <div class="header-container">
+      <div style="width:10px;"></div>
+      <div class="logo">
+        <div class="logo-icon">FL</div>
+        <span class="logo-text">FlexLearn</span>
+      </div>
+      
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Contact</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <span class="moon">🌙</span>
+          <span class="sun">☀️</span>
+        </button>
+        
+        <a href="#" class="btn-primary">Login</a>
+        <a href="#" class="btn-secondary desktop-only">Register</a>
+        
+        <button class="mobile-user-menu">👤</button>
+      </div>
+    </div>
+  </header>
+  
+  <main>
+    <section class="banner-section">
+      <div class="banner-container" id="bannerContainer">
+        <div class="banner active">
+          <div class="banner-content">
+            <h1>Discover a New Way to Learn</h1>
+            <p>Personalized learning paths designed just for you</p>
+            <button class="btn-primary">Get Started</button>
+          </div>
+        </div>
+        
+        <div class="banner">
+          <div class="banner-content">
+            <h1>Learn from Industry Experts</h1>
+            <p>Courses curated by professionals with real-world experience</p>
+            <button class="btn-primary">Browse Courses</button>
+          </div>
+        </div>
+        
+        <div class="banner">
+          <div class="banner-content">
+            <h1>Verified Certifications</h1>
+            <p>Blockchain-based certifications trusted by employers</p>
+            <button class="btn-primary">Learn More</button>
+          </div>
+        </div>
+      </div>
+      
+      <div class="banner-controls">
+        <button class="banner-arrow prev" id="prevBanner">❮</button>
+        <div class="banner-dots" id="bannerDots">
+          <button class="dot active" data-index="0"></button>
+          <button class="dot" data-index="1"></button>
+          <button class="dot" data-index="2"></button>
+        </div>
+        <button class="banner-arrow next" id="nextBanner">❯</button>
+      </div>
+    </section>
+    
+    <section class="courses-section">
+      <div class="section-header">
+        <div>
+          <span class="tag">Popular Courses</span>
+          <h2>Expand Your Knowledge</h2>
+        </div>
+        
+        <a href="#" class="view-all">View All Courses ❯</a>
+      </div>
+      
+      <div class="courses-grid">
+        <div class="course-card">
+          <div class="course-image">
+            <img src="https://images.unsplash.com/photo-1581092921461-7384172bcec9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Machine Learning">
+            <div class="course-level">Beginner</div>
+            <div class="bookmark-button">🔖</div>
+          </div>
+          
+          <div class="course-details">
+            <h3>Introduction to Machine Learning</h3>
+            <p class="instructor">by Dr. Sarah Johnson</p>
+            
+            <div class="course-meta">
+              <div class="course-rating">⭐ 4.8</div>
+              <div class="course-students">👥 1245 students</div>
+            </div>
+            
+            <div class="course-footer">
+              <div class="course-duration">⏱️ 8 weeks</div>
+              <button class="view-details">View Details</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="course-card">
+          <div class="course-image">
+            <img src="https://images.unsplash.com/photo-1543013309-0d1f4edeb868?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Web Development">
+            <div class="course-level">Advanced</div>
+            <div class="bookmark-button">🔖</div>
+          </div>
+          
+          <div class="course-details">
+            <h3>Advanced Web Development with React</h3>
+            <p class="instructor">by Michael Chen</p>
+            
+            <div class="course-meta">
+              <div class="course-rating">⭐ 4.9</div>
+              <div class="course-students">👥 982 students</div>
+            </div>
+            
+            <div class="course-footer">
+              <div class="course-duration">⏱️ 10 weeks</div>
+              <button class="view-details">View Details</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="course-card">
+          <div class="course-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2015&q=80" alt="Data Science">
+            <div class="course-level">Intermediate</div>
+            <div class="bookmark-button">🔖</div>
+          </div>
+          
+          <div class="course-details">
+            <h3>Data Science Fundamentals</h3>
+            <p class="instructor">by Emily Rodriguez</p>
+            
+            <div class="course-meta">
+              <div class="course-rating">⭐ 4.7</div>
+              <div class="course-students">👥 1569 students</div>
+            </div>
+            
+            <div class="course-footer">
+              <div class="course-duration">⏱️ 12 weeks</div>
+              <button class="view-details">View Details</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="course-card">
+          <div class="course-image">
+            <img src="https://images.unsplash.com/photo-1639322537228-f710d846310a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2232&q=80" alt="Blockchain">
+            <div class="course-level">Advanced</div>
+            <div class="bookmark-button">🔖</div>
+          </div>
+          
+          <div class="course-details">
+            <h3>Blockchain Technology & Applications</h3>
+            <p class="instructor">by James Wilson</p>
+            
+            <div class="course-meta">
+              <div class="course-rating">⭐ 4.6</div>
+              <div class="course-students">👥 842 students</div>
+            </div>
+            
+            <div class="course-footer">
+              <div class="course-duration">⏱️ 8 weeks</div>
+              <button class="view-details">View Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="roles-section">
+      <div class="section-content">
+        <div class="section-header centered">
+          <span class="tag">Join Our Community</span>
+          <h2>Find Your Role</h2>
+          <p class="section-desc">FlexLearn offers tailored experiences for different user types. Select your role to get started with a customized journey.</p>
+        </div>
+        
+        <div class="roles-grid">
+          <div class="role-card">
+            <div class="role-icon">🎓</div>
+            <h3>Student</h3>
+            <p>Access courses and track your progress</p>
+            <button class="btn-primary">Get Started</button>
+          </div>
+          
+          <div class="role-card">
+            <div class="role-icon">🏫</div>
+            <h3>School/College/University</h3>
+            <p>Partner with us for institutional learning</p>
+            <button class="btn-primary">Get Started</button>
+          </div>
+          
+          <div class="role-card">
+            <div class="role-icon">👨‍🏫</div>
+            <h3>Faculty/SME</h3>
+            <p>Become an instructor and share knowledge</p>
+            <button class="btn-primary">Get Started</button>
+          </div>
+          
+          <div class="role-card">
+            <div class="role-icon">💼</div>
+            <h3>Hiring Partners</h3>
+            <p>Connect with skilled graduates</p>
+            <button class="btn-primary">Get Started</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-branding">
+          <div class="logo">
+            <div class="logo-icon">FL</div>
+            <span class="logo-text">FlexLearn</span>
+          </div>
+          <p>A next-generation learning platform with AI-driven personalized learning paths and blockchain certifications.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+            <a href="#" aria-label="YouTube">📹</a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-subscribe">
+          <h3>Subscribe</h3>
+          <p>Stay updated with our latest courses and news.</p>
+          <form class="subscribe-form">
+            <input type="email" placeholder="Your email">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2023 FlexLearn. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>
